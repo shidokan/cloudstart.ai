@@ -85,10 +85,10 @@ export default function AboutPage() {
             <div>
               <div className="about-photo-wrap">
                 <Image
-                  src="/jcueva-headshot.jpg"
+                  src="/jcueva-headshot.png"
                   alt="John Carlo Cueva - Founder & Principal Architect"
                   width={280}
-                  height={297}
+                  height={255}
                   className="about-photo"
                   priority
                 />
