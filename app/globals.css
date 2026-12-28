@@ -96,11 +96,7 @@ nav{background:rgba(245,240,234,0.92);backdrop-filter:blur(12px);border-bottom:1
 .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .case-card{border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all .3s;cursor:pointer;background:var(--bg)}
 .case-card:hover{border-color:var(--orange);transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,0.08)}
-.case-thumb{height:170px;background:var(--navy);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
-  background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:24px 24px}
-.case-thumb .tl{position:absolute;top:10px;left:12px;font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:10px;color:#4A6080;text-transform:uppercase;letter-spacing:1px}
-.case-thumb .tr{position:absolute;top:10px;right:12px;font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:10px;color:#4A6080;text-transform:uppercase;letter-spacing:1px}
-.case-thumb .diagram{color:var(--teal);font-size:44px;opacity:0.35}
+.case-bar{background:var(--navy);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:10px;color:#6B82A0;text-transform:uppercase;letter-spacing:1px}
 .case-body{padding:18px 20px}
 .case-badges{font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--orange);margin-bottom:10px}
 .case-card h3{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:6px}

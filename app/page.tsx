@@ -10,7 +10,7 @@ const caseStudies = [
     title: "GE Healthcare LZA",
     desc: "Self-service AWS account vending built on Control Tower and the Landing Zone Accelerator.",
     diagram: "\u25A2\u25A2\u25A2",
-    url: "https://shidokan.github.io/ge-healthcare-lza/",
+    url: "https://shidokan.github.io/GE-AWS-LZA/",
   },
   {
     fig: "02",
@@ -19,7 +19,7 @@ const caseStudies = [
     title: "Bechtel Innovation Sandbox",
     desc: "A governed AWS sandbox for vendor AI with isolated accounts and an agentic RAG assistant.",
     diagram: "\u2739\u2699",
-    url: "https://shidokan.github.io/bechtel-innovation-sandbox/",
+    url: "https://shidokan.github.io/bechtel/",
   },
   {
     fig: "03",
@@ -286,12 +286,9 @@ export default function Home() {
           <div className="cases-grid">
             {caseStudies.map((cs) => (
               <div className="case-card" key={cs.fig}>
-                <div className="case-thumb">
-                  <span className="tl">
-                    Fig. {cs.fig} &middot; {cs.type}
-                  </span>
-                  <span className="tr">&#8599;</span>
-                  <div className="diagram">{cs.diagram}</div>
+                <div className="case-bar">
+                  <span>Fig. {cs.fig} &middot; {cs.type}</span>
+                  <span>&#8599;</span>
                 </div>
                 <div className="case-body">
                   <div className="case-badges">{cs.badges}</div>
