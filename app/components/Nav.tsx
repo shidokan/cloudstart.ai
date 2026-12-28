@@ -17,6 +17,7 @@ export default function Nav() {
             <Link href="/services">Services</Link>
             <Link href="/case-studies">Case Studies</Link>
             <Link href="/#estimator">Estimator</Link>
+            <Link href="/about">About</Link>
             <Link href="/#contact">Contact</Link>
           </div>
           <Link href="/#contact">
