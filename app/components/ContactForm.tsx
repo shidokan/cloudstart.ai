@@ -154,6 +154,13 @@ export default function ContactForm() {
               Get Started &rarr;
             </button>
           </div>
+          <div className="form-ai-disclosure">
+            <strong>AI-Powered Intake</strong> &mdash; Your inquiry is processed by a CloudStart AI agent
+            that handles intake, follow-up emails, scoping questions, and drafts
+            your SOW and cost proposal. A principal architect reviews every
+            deliverable before it reaches you. In the future, an AI agent may
+            also call you for clarification or additional details.
+          </div>
         </div>
       </div>
     </section>

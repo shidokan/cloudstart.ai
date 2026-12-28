@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
@@ -82,6 +83,16 @@ export default function AboutPage() {
         <div className="section-inner">
           <div className="about-founder-grid">
             <div>
+              <div className="about-photo-wrap">
+                <Image
+                  src="/jcueva-headshot.jpg"
+                  alt="John Carlo Cueva - Founder & Principal Architect"
+                  width={280}
+                  height={297}
+                  className="about-photo"
+                  priority
+                />
+              </div>
               <div className="section-label">Founder & Principal Architect</div>
               <h2 className="about-name">John Carlo Cueva</h2>
               <p className="about-bio">
