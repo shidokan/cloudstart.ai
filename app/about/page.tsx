@@ -87,8 +87,8 @@ export default function AboutPage() {
                 <Image
                   src="/jcueva-headshot.png"
                   alt="John Carlo Cueva - Founder & Principal Architect"
-                  width={280}
-                  height={255}
+                  width={300}
+                  height={526}
                   className="about-photo"
                   priority
                 />
