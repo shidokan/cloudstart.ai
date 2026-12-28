@@ -83,18 +83,20 @@ export default function AboutPage() {
         <div className="section-inner">
           <div className="about-founder-grid">
             <div>
-              <div className="about-photo-wrap">
+              <div className="about-name-row">
                 <Image
                   src="/jcueva-headshot.png"
                   alt="John Carlo Cueva - Founder & Principal Architect"
-                  width={300}
-                  height={526}
+                  width={120}
+                  height={210}
                   className="about-photo"
                   priority
                 />
+                <div>
+                  <div className="section-label">Founder & Principal Architect</div>
+                  <h2 className="about-name">John Carlo Cueva</h2>
+                </div>
               </div>
-              <div className="section-label">Founder & Principal Architect</div>
-              <h2 className="about-name">John Carlo Cueva</h2>
               <p className="about-bio">
                 Principal AWS/Azure/AI Architect with 21+ years of enterprise
                 architecture experience. Background spans federal work (SAIC/VA),
