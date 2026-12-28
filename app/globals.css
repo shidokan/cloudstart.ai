@@ -74,6 +74,7 @@ nav{background:rgba(245,240,234,0.92);backdrop-filter:blur(12px);border-bottom:1
 
 /* SECTIONS */
 .section{padding:80px 32px}
+.section+.section{padding-top:40px}
 .section-inner{max-width:1200px;margin:0 auto}
 .section-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
 .section-label{font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--orange)}
