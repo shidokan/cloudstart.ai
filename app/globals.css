@@ -204,6 +204,8 @@ footer{background:var(--navy);padding:32px}
 .about-stat{text-align:center;padding:16px;background:var(--white);border:1px solid var(--border);border-radius:8px}
 .about-stat-num{display:block;font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:28px;font-weight:700;color:var(--navy)}
 .about-stat-label{font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.5px}
+.about-linkedin{display:inline-block;margin-top:8px;margin-bottom:8px;font-size:14px;font-weight:600;color:var(--orange);transition:color .2s}
+.about-linkedin:hover{color:var(--orange-hover)}
 .about-certs-panel{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:24px;align-self:start}
 .about-cert-row{padding:8px 0;border-bottom:1px solid var(--border-light);font-size:13px;color:var(--text-mid)}
 .about-timeline{display:flex;flex-direction:column;gap:0}

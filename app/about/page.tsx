@@ -97,6 +97,14 @@ export default function AboutPage() {
                 BS in Aeronautical Engineering from the University of Illinois
                 at Urbana-Champaign.
               </p>
+              <a
+                href="https://www.linkedin.com/in/shidokan/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="about-linkedin"
+              >
+                LinkedIn Profile &#8599;
+              </a>
               <div className="about-stats-row">
                 <div className="about-stat">
                   <span className="about-stat-num">600+</span>
