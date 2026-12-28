@@ -1,3 +1,6 @@
+import Link from "next/link";
+import Nav from "./components/Nav";
+import Footer from "./components/Footer";
 import Estimator from "./components/Estimator";
 import ContactForm from "./components/ContactForm";
 import Chatbot from "./components/Chatbot";
@@ -102,28 +105,7 @@ const clients = [
 export default function Home() {
   return (
     <>
-      {/* TOP BAR */}
-      <div className="topbar">
-        <span>Cloud &amp; AI Architecture &middot; AWS &middot; Azure</span>
-        <span>CloudStart AI Group &middot; cloudstart.ai</span>
-      </div>
-
-      {/* NAV */}
-      <nav>
-        <div className="nav-inner">
-          <div className="logo">
-            CloudStart <span>AI Group</span>
-          </div>
-          <div className="nav-mid">cloudstart.ai</div>
-          <div className="nav-links">
-            <a href="#services">Services</a>
-            <a href="#cases">Case Studies</a>
-            <a href="#estimator">Estimator</a>
-            <a href="#contact">Contact</a>
-          </div>
-          <button className="nav-cta">Get Started</button>
-        </div>
-      </nav>
+      <Nav />
 
       {/* HERO */}
       <section className="hero">
@@ -248,9 +230,9 @@ export default function Home() {
                 Five ways we help enterprise teams
               </div>
             </div>
-            <a href="#" className="section-link">
+            <Link href="/services" className="section-link">
               All Services &rarr;
-            </a>
+            </Link>
           </div>
           <div className="services-grid">
             {serviceCards.map((svc) => (
@@ -279,9 +261,9 @@ export default function Home() {
                 Architecture you can open and explore
               </div>
             </div>
-            <a href="#" className="section-link">
+            <Link href="/case-studies" className="section-link">
               All 13 Case Studies &rarr;
-            </a>
+            </Link>
           </div>
           <div className="cases-grid">
             {caseStudies.map((cs) => (
@@ -332,19 +314,7 @@ export default function Home() {
       {/* CHATBOT */}
       <Chatbot />
 
-      {/* FOOTER */}
-      <footer>
-        <div className="footer-inner">
-          <div className="footer-logo">
-            CloudStart <span>AI Group</span>
-          </div>
-          <div className="footer-links">
-            Cloud architecture &middot; AI &amp; GenAI &middot; DevOps &amp; IaC
-            &middot; Security &amp; Governance &middot; FinOps
-          </div>
-          <div className="footer-domain">cloudstart.ai</div>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }

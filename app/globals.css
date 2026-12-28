@@ -195,6 +195,26 @@ footer{background:var(--navy);padding:32px}
 .chat-send:hover{background:var(--orange-hover)}
 .chat-powered{text-align:center;padding:6px;font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:1px;text-transform:uppercase;border-top:1px solid var(--border-light)}
 
+/* PAGE HEADER (inner pages) */
+.page-header{padding:60px 32px 40px;border-bottom:1px solid var(--border)}
+.page-header-inner{max-width:1200px;margin:0 auto}
+.page-title{font-family:var(--font-source-serif),'Source Serif 4',serif;font-size:clamp(32px,4vw,48px);font-weight:600;color:var(--navy);letter-spacing:-1px;margin-top:8px}
+.page-desc{font-size:16px;color:var(--text-muted);line-height:1.7;margin-top:16px;max-width:640px}
+
+/* SERVICE DETAIL (services page) */
+.svc-detail-head{display:flex;gap:20px;align-items:flex-start;margin-bottom:36px}
+.svc-detail-num{font-family:var(--font-dm-mono),'DM Mono',monospace;font-size:48px;font-weight:700;color:var(--border);line-height:1}
+.svc-detail-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.svc-detail-desc{font-size:15px;color:var(--text-mid);line-height:1.8;margin-bottom:24px}
+.svc-detail-cap-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--navy);margin-bottom:12px;font-family:var(--font-dm-mono),'DM Mono',monospace}
+.svc-detail-caps{list-style:none;padding:0}
+.svc-detail-caps li{padding:10px 0;border-bottom:1px solid var(--border-light);font-size:13px;color:var(--text-mid);padding-left:16px;position:relative}
+.svc-detail-caps li::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.svc-detail-cases{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:24px;align-self:start}
+.svc-case-link{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border-light);font-size:14px;color:var(--navy);font-weight:500;transition:color .2s}
+.svc-case-link:hover{color:var(--orange)}
+.svc-est-link{display:block;margin-top:16px;font-size:13px;color:var(--orange);font-weight:600;text-transform:uppercase;letter-spacing:0.5px}
+
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;padding:60px 24px 40px}
   .arch-diagram{display:none}
@@ -210,4 +230,7 @@ footer{background:var(--navy);padding:32px}
   .topbar{display:none}
   .logos-row{gap:24px}
   .chat-panel{width:calc(100vw - 32px);right:16px;bottom:88px}
+  .svc-detail-grid{grid-template-columns:1fr}
+  .svc-detail-head{flex-direction:column;gap:8px}
+  .svc-detail-num{font-size:32px}
 }
