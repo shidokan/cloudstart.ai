@@ -9,7 +9,8 @@ export default function Footer() {
         </Link>
         <div className="footer-links">
           Cloud architecture &middot; AI &amp; GenAI &middot; DevOps &amp; IaC
-          &middot; Security &amp; Governance &middot; FinOps
+          &middot; Security &amp; Governance &middot; FinOps &middot; Digital
+          Experience
         </div>
         <div className="footer-domain">cloudstart.ai</div>
       </div>

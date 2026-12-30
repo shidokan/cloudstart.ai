@@ -61,6 +61,7 @@ export default function ContactForm() {
                 <option value="devops">DevOps &amp; IaC</option>
                 <option value="security">Security &amp; Governance</option>
                 <option value="finops">FinOps</option>
+                <option value="digital">Digital Experience &amp; UI</option>
               </select>
             </div>
             {service === "cloud" && (
@@ -114,6 +115,19 @@ export default function ContactForm() {
                   <option>Select...</option>
                   <option>FinOps Assessment</option>
                   <option>Right-Sizing &amp; Savings Roadmap</option>
+                </select>
+              </div>
+            )}
+            {service === "digital" && (
+              <div className="form-group">
+                <label className="form-label">Digital Experience Sub-Service</label>
+                <select className="form-input">
+                  <option>Select...</option>
+                  <option>Web Application / Dashboard</option>
+                  <option>Internal Tool / Admin Portal</option>
+                  <option>Client-Facing Portal</option>
+                  <option>Design System / Component Library</option>
+                  <option>Landing Page / Marketing Site</option>
                 </select>
               </div>
             )}

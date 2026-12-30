@@ -66,6 +66,12 @@ const serviceCards = [
     title: "FinOps",
     desc: "Cloud cost assessments, right-sizing, and savings roadmaps.",
   },
+  {
+    num: "06",
+    icon: "\u25A8",
+    title: "Digital Experience & UI",
+    desc: "Custom web applications, dashboards, portals, and design systems built on modern frameworks.",
+  },
 ];
 
 const archLayers = [
@@ -211,6 +217,7 @@ export default function Home() {
               "CI/CD & IaC",
               "Governance",
               "FinOps",
+              "Digital Experience",
             ].map((s) => (
               <span className="strip-item" key={s}>
                 {s}
@@ -227,7 +234,7 @@ export default function Home() {
             <div>
               <div className="section-label">01 / Services</div>
               <div className="section-title">
-                Five ways we help enterprise teams
+                Six ways we help enterprise teams
               </div>
             </div>
             <Link href="/services" className="section-link">

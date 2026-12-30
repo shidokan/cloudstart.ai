@@ -13,6 +13,8 @@ const services = [
   { name: "CI/CD Pipeline Engineering", low: 72, high: 144 },
   { name: "FinOps Assessment", low: 48, high: 96 },
   { name: "MAP Assessment (AWS-funded)", low: 96, high: 163 },
+  { name: "Web Application / Dashboard", low: 96, high: 192 },
+  { name: "Design System / Component Library", low: 72, high: 144 },
 ];
 
 type Scope = "lean" | "typical" | "extended";

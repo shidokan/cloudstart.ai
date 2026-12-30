@@ -118,6 +118,26 @@ const services = [
       { title: "Graham Packaging FinOps", url: "https://blue-meadow-0f775df1e.6.azurestaticapps.net/" },
     ],
   },
+  {
+    num: "06",
+    icon: "\u25A8",
+    title: "Digital Experience & UI",
+    tagline: "Custom web applications, dashboards, and portals built on modern frameworks.",
+    description:
+      "We design and build the front-end experiences that sit on top of cloud and AI infrastructure. From internal dashboards to client-facing portals, every application is production-grade, responsive, and built with the same architectural rigor as the backend.",
+    capabilities: [
+      "Custom web applications (Next.js, React, TypeScript)",
+      "Internal tools and admin portals",
+      "Client-facing self-service portals",
+      "Interactive data dashboards and visualizations",
+      "Design systems and component libraries",
+      "Landing pages and marketing sites",
+      "Responsive design and mobile optimization",
+    ],
+    caseStudies: [
+      { title: "CloudStart.ai Website", url: "https://www.cloudstart.ai" },
+    ],
+  },
 ];
 
 export default function ServicesPage() {
@@ -129,7 +149,7 @@ export default function ServicesPage() {
       <div className="page-header">
         <div className="page-header-inner">
           <div className="section-label">Services</div>
-          <h1 className="page-title">Five ways we help enterprise teams</h1>
+          <h1 className="page-title">Six ways we help enterprise teams</h1>
           <p className="page-desc">
             From cloud architecture to AI platforms, we build production-grade
             systems across the full stack. Every engagement includes an architect,
